@@ -8,11 +8,11 @@ import random
 
 run = True
 
-name = []
-title = []
+name = ["1", "2", "3", "4", "5"]
+title = ["a", "b", "c", "d", "e"]
 
 while run == True:
-    print (f"{name(random.choice(name))}, {title(random.choice(title))}")
+    print (f"{random.choice(name)}, {random.choice(title)}")
     answer = input("Would you like another name? (y/n): ")
     if answer.lower() != "y":
         run = False
