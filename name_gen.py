@@ -1,6 +1,6 @@
 """
 Fantasy Name Generator
-Generates a randome fantasy name with a title
+Generates a random fantasy name with a title
 Ryan Adkins 
 1/29/26
 """
@@ -8,8 +8,8 @@ import random
 
 run = True
 
-name = ["1", "2", "3", "4", "5"]
-title = ["a", "b", "c", "d", "e"]
+name = ["Igridel", "Starsere", "Solanix", "Nayr", "Thalor", "Virel", "Zanther", "Kyros", "Lunara", "Draxis"]
+title = ["the Unmaker", "the Forever", "the Sage", "the Warrior", "the Shadow", "the Brave", "the Cunning", "the Swift", "the Bold", "the Just"]
 
 while run == True:
     print (f"{random.choice(name)}, {random.choice(title)}")
